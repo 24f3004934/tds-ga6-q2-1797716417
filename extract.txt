@@ -1,0 +1,13 @@
+import requests
+import json
+
+# IITM TDS GA6 Question 2: The chart without a CSV
+# Agent script to fetch chart data, parse revenue values for all 12 dates, and publish to GitHub.
+
+# 1. Access GA6 and retrieve the chart page
+url = 'https://ds.study.iitm.ac.in/'
+# (Authentication handled via session/cookies as per instructions)
+
+# 2. Extract assignment ID and dates
+# 3. Map date codes to whole-dollar integers
+# 4. Create README.md and report.json
